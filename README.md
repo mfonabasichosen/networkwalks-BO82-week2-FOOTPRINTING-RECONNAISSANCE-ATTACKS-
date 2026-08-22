@@ -123,17 +123,26 @@ Finally, I learned that reconnaissance and scanning must always be performed wit
 
 ## 8. Evidences Collected
 
-- `1_whois.png`
-- `2_whatweb.png`
-- `3_nslookup.png`
-- `4_curl.png`
-- `5_wafw00f.png`
+<img width="1920" height="1080" alt="Screenshot_1-whois" src="https://github.com/user-attachments/assets/d7993bef-8a1c-40b9-9d67-2ea96b9a8373" />
+
+<img width="1920" height="1080" alt="Screenshot_2-whatweb" src="https://github.com/user-attachments/assets/db229836-430c-4837-8eb8-b7675400df20" />
+
+<img width="1920" height="1080" alt="Screenshot_3-nslookup" src="https://github.com/user-attachments/assets/328ba7f1-ee7e-45f3-8e5d-ab58ee201f10" />
+
+<img width="1920" height="1080" alt="Screenshot_4-curl" src="https://github.com/user-attachments/assets/6b3244c7-4784-430a-b4d1-e1d0ef5455f6" />
+
+<img width="1920" height="1080" alt="Screenshot_5-dnsrecon" src="https://github.com/user-attachments/assets/97df6a7f-9f9d-4480-93ce-5abe6226d736" />
+
+<img width="1920" height="1080" alt="Screenshot_6-zenmap-scan" src="https://github.com/user-attachments/assets/a306ac75-8e67-4f0e-9abb-a464721b8b52" />
+
+<img width="1920" height="1080" alt="Screenshot_7-zenmap" src="https://github.com/user-attachments/assets/15f11969-02b1-4edd-a013-f44f9ce05821" />
 
 ---
 
 ### 👤 Author
 **Chosen Mfonabasi**
 Cybersecurity Intern B082
+LinkedIn: www.linkedin.com/in/chosen-mfonabasi-5a297a3b7
 
 ### 📌 Project Information
 **Program Name:** Cybersecurity program at Networkwalks | **Week:** 02 | **Repository:** GitHub
