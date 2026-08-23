@@ -1,5 +1,21 @@
 <h1 align="center">PENETRATION TESTING REPORT</h1>
 
+<div align="center">
+  
+**![Skill](https://img.shields.io/badge/Cybersecurity-red?logo=hackthebox&logocolor=white)**
+**![Virtualbox](https://img.shields.io/badge/-Virtualbox_v7.2-blue?logo=virtualbox&logocolor=white)**
+**![Kali](https://img.shields.io/badge/Kali_Linux_v2026.1-7C3AED?logo=kalilinux&logoColor=white)**
+**![Network](https://img.shields.io/badge/Network-10.0.0.0%2F24-14b8a6)**
+**![Pentest](https://img.shields.io/badge/Penetration_Testing-red?logo=kalilinux&logoColor=black)**
+**![Skill](https://img.shields.io/badge/Virtualization-blue?logo=virtualbox&logocolor=white)**
+**![Tool](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)**
+**![NetworkWalks](https://img.shields.io/badge/NetworkWalks-b22222)**
+**![Hacking](https://img.shields.io/badge/Ethical_Hacking-green?logo=kalilinux&logoColor=black)**
+**![Skill](https://img.shields.io/badge/Skill-Footprinting_&_Network_Scanning-red?logo=linux&logoColor=blue)**
+**![Chosen Mfonabasi](https://img.shields.io/badge/Chosen_Mfonabasi-red?logo=github&logocolor=white)**
+
+</div>
+
 
 ---
 
@@ -12,10 +28,10 @@
 | **Pentester Name (Cybersecurity Professional)** | Chosen Mfonabasi |
 | **Program/Batch** | B082-Networkwalks |
 | **Date** | 17 August 2026 |
-| **Modules completed** | W2-PM1 (Multiple Kali Tools), W2-PM5 (Zenmap Scanning) |
+| **Modules completed** | • W2-PM1 (Multiple Kali Tools)<br>• W2-PM3 (Maltego Visual OSINT)<br>• W2-PM4 (theHarvester Passive Discovery)<br>• W2-PM5 (Zenmap Scanning) |
 | **Client/Target** | 1. Networkwalks (secured written permission already) 2. My own local LAN Network |
 | **Permission secured from client?** | Yes |
-| **Phases covered** | Phase 1: Reconnaissance & Footprinting, Phase 2: Scanning & Network Discovery, Phase 3-5: In Progress |
+| **Phases covered** | Phase 1: Reconnaissance & Footprinting<br> Phase 2: Scanning & Network Discovery<br> Phase 3-5: In Progress |
 
 ---
 
@@ -61,7 +77,21 @@ Next, I used Wafw00f to determine whether a Web Application Firewall was protect
 
 Finally, I used DNSRecon to enumerate DNS records. The results provided information relating to name servers, mail servers, SPF/TXT records, service records and DNS software information.
 
-### 4.2 Network Scanning with Zenmap
+### 4.2 Maltego Visual OSINT
+Using Maltego Graph 4.12.1, I performed visual entity mapping and relationship analysis:
+
+Configured Maltego Data Hub transforms.
+Ran email transforms against networkwalks.com to confirm domain contacts (info@networkwalks.com).
+
+### 4.3 theHarvester Footprinting
+Using theHarvester 4.10.1, I conducted passive subdomain and email discovery. Ran theHarvester -d networkwalks.com -l 1000 -b all. Discovering:
+
+3 ASNs identified (AS13335 / Cloudflare, AS31898, AS46606)
+2 public IPs: 172.67.xxx.xxx, 192.232.xxx.xxx (masked — Cloudflare / hosting provider range, full addresses in report)
+1 public contact email: info@networkwalks.com
+23 subdomain/host records (cpanel, webmail, autodiscover, mail, ftp, etc.)
+
+### 4.4 Network Scanning with Zenmap
 
 For the second activity, I used Zenmap to perform network discovery on my local network. The practical required me to identify my local IP address and subnet, discover live hosts, identify their IP and MAC addresses, and map the network topology.
 
@@ -158,6 +188,39 @@ dnsrecon -d networkwalks.com
 ---
 
 <img width="1920" height="1080" alt="Screenshot_7-zenmap" src="https://github.com/user-attachments/assets/15f11969-02b1-4edd-a013-f44f9ce05821" />
+
+### Maltego Data Hub & Transform Hub Setup
+Maltego Graph 4.12.1 setup with OSINT transforms and partner integrations.
+
+<img width="1364" height="742" alt="Screenshot_9-maltego-data-hub" src="https://github.com/user-attachments/assets/48ff4f9e-dad2-4e90-84e8-851de95e1583" />
+
+---
+
+### Maltego Domain-to-Contact Linkage on networkwalks.com
+Graph mapping associating networkwalks.com domain node with info@networkwalks.com contact.
+
+<img width="1366" height="768" alt="Screenshot_10-maltego_networkwalks" src="https://github.com/user-attachments/assets/90c57000-e2b1-4648-8975-0a7b9478834f" />
+
+---
+
+### theHarvester Passive OSINT Evidence 
+Subdomain Enumeration via Baidu Search Engine
+Passive harvest of subdomains without generating direct traffic on the target.
+
+<img width="1366" height="768" alt="Screenshot_11-theharvester-baidu-scan" src="https://github.com/user-attachments/assets/c2a595b0-9cc0-4923-8491-45f61c54f7ca" />
+
+---
+
+### Multi-Source Engine Passive Scan (-b all)
+theHarvester query across all search engines discovering 21 hosts, 2 IPs, 1 email and 3 ASNs.
+
+<img width="1366" height="768" alt="Screenshot_12-theharvester-all-sources" src="https://github.com/user-attachments/assets/fa23e0fc-c38d-47df-a4e0-8d227bdf1b07" />
+
+
+
+
+
+
 
 
 ---
