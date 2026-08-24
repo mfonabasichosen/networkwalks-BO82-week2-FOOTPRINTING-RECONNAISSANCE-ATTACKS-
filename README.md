@@ -49,15 +49,17 @@ All commands were run in Kali Linux (footprinting) and on a Windows PC with Zenm
 
 | Tool | Purpose |
 |---|---|
-| Kali Linux & Windows | Operating systems used for reconnaissance activities |
+| Kali Linux | Operating systems used for reconnaissance and scanning activities. |
 | WHOIS | Find domain registration details (owner, dates, name servers). |
 | whatweb | Fingerprint web technologies (server, CMS, plugins, IP). |
 | nslookup | Resolve the domain name to its IP address using DNS. |
 | curl -I | Read the HTTP response headers of the website. |
 | wafw00f | Detect whether a Web Application Firewall protects the site. |
 | dnsrecon | Enumerate all DNS records (NS, MX, SPF, TXT, SRV). |
+| Maltego | Visual OSINT and relationship mapping. |
+| theHarvester | Passive Reconnaissance and OSINT collection. |
 | Zenmap (Nmap GUI) | Scan the local subnet to find live hosts, IPs and MAC addresses. |
-| Kali Linux CMD | Local IP and MAC address identification |
+| Kali Linux CMD | Local IP and MAC address identification. |
 
 ## 4. Activities Performed
 
@@ -228,7 +230,7 @@ theHarvester query across all search engines discovering 21 hosts, 2 IPs, 1 emai
 
 ### 👤 Author
 **Chosen Mfonabasi**
-Cybersecurity Intern B082
+(Cybersecurity Intern B082)
 
 
 LinkedIn: www.linkedin.com/in/chosen-mfonabasi-5a297a3b7
